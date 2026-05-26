@@ -1,0 +1,19 @@
+{
+  "name": "discord-server-setup",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "setup": "node src/setup-server.mjs",
+    "roles-bot": "node src/roles-bot.mjs",
+    "audit": "node src/audit-server.mjs",
+    "archive-legacy": "node src/archive-legacy.mjs",
+    "post-bot-guides": "node src/post-bot-guides.mjs",
+    "refine-layout": "node src/refine-layout.mjs",
+    "check": "node --check src/setup-server.mjs && node --check src/roles-bot.mjs && node --check src/audit-server.mjs && node --check src/archive-legacy.mjs && node --check src/post-bot-guides.mjs && node --check src/refine-layout.mjs"
+  },
+  "dependencies": {
+    "discord.js": "^14.22.1",
+    "dotenv": "^16.6.1"
+  }
+}
